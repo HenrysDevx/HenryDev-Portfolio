@@ -196,7 +196,7 @@ export const projects: Project[] = [
     categories: ['frontend', 'automation'],
     status: 'production',
     featured: true,
-    repoUrl: 'https://github.com/HenrysDevx/Vale-das-Tumbas-2D',
+    repoUrl: 'https://github.com/HenrysDevx/Vale-das-Tumbas',
     demoUrl: null,
   },
   {

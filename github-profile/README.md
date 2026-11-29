@@ -83,7 +83,7 @@
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
 | **[Conserva Predial](https://github.com/HenrysDevx/Conserva-Predial)** | Sistema de chamados de manutenção predial com fluxo auditado e relatórios | `React` `Node.js` `PostgreSQL` |
-| **[Vale das Tumbas 2D](https://github.com/HenrysDevx/Vale-das-Tumbas)** | Jogo em pixel art para aprender lógica de programação | `JavaScript` `Canvas` |
+| **[Vale das Tumbas 2D](https://github.com/HenrysDevx/Vale-das-Tumbas)** · [jogar](https://vale-das-tumbas-2d.vercel.app/) | Jogo em pixel art para aprender lógica de programação | `JavaScript` `Canvas` |
 | **[EcoAventura](https://github.com/HenrysDevx/EcoAventura)** | Plataforma de educação ambiental com gamificação e IA | `FlutterFlow` `Supabase` `Gemini` |
 | **[Portfólio](https://github.com/HenrysDevx/HenryDev-Portfolio)** | Este portfólio, bilíngue e publicado no GitHub Pages | `React` `TypeScript` `Vite` |
 

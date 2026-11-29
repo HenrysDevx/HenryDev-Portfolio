@@ -1,10 +1,10 @@
 # Relatório de entrega — Portfólio Abraão Henrique
 
-**Data:** 27/11/2026
+**Data:** 29/11/2026
 **Branch:** `claude/amazing-gates-t5dres`
 **Commits:** `d591358` · `17a575a` · correção do usuário do GitHub
 **Estado:** implementado, compilado, testado e enviado para o repositório remoto.
-**Pull request:** [#1](https://github.com/analistatatico/HenryDev-Portfolio/pull/1) (draft)
+**Pull request:** [#1](https://github.com/HenrysDevx/HenryDev-Portfolio/pull/1) (draft)
 
 ---
 
@@ -140,48 +140,25 @@ Todos em Chromium headless sobre o build de produção (`npm run preview`).
 
 ### Resolvida — usuário do GitHub
 
-O username correto é **`analistatatico`**. "HenryDev" é apenas o *nome de exibição* do
-perfil, não o identificador da conta.
+O username da conta é **`HenrysDevx`** (renomeado de `analistatatico` em 29/11/2026;
+o nome antigo já responde 404). "HenryDev" é o *nome de exibição* do perfil, não o
+identificador — e o usuário `HenryDev` no GitHub pertence a outra conta.
 
-Confirmado pela API pública: conta `analistatatico`, nome de exibição "HenryDev", bio
-*"Estudante de Ciência da Computação com experiência prática no desenvolvimento de
-aplicações Full Stack."*, criada em 26/06/2026, dona deste repositório.
+Todas as referências foram migradas: `src/data/profile.ts`, `index.html`,
+`public/sitemap.xml`, `public/robots.txt`, os dois READMEs, `INSTRUCOES.md` e o
+remote do git.
 
-O usuário `HenryDev` no GitHub é de **outra pessoa** (ID 1912465, 33 repositórios de cursos
-de machine learning da Udacity, 2017–2022). Não deve ser usado em links, badges ou consultas
-de API.
-
-Ajustes aplicados:
-
-| Arquivo | Alteração |
-| --- | --- |
-| `src/data/profile.ts` | `githubUsername: 'analistatatico'` · `links.github` · `links.website` · `showGithubActivity: true` |
-| `index.html` | Canônica, `og:url`, `og:image`, `twitter:image`, `schema.org` |
-| `public/sitemap.xml` | 6 URLs |
-| `public/robots.txt` | URL do sitemap |
-| `github-profile/README.md` | Badges, imagem, cartões de estatísticas, links |
-| `github-profile/INSTRUCOES.md` | Nomes dos repositórios |
-| `README.md` | Seção de publicação |
-
-Endereço final do site: **`https://analistatatico.github.io/`**
-Repositório de publicação: **`analistatatico/analistatatico.github.io`**
-Repositório do README de perfil: **`analistatatico/analistatatico`**
-
-A seção de atividade do GitHub foi ligada e exibe dados reais da conta. Hoje são números
-modestos (1 repositório, 1 seguidor, 0 gists) e a barra de linguagens não aparece porque o
-único repositório ainda não tem código na `main`. Isso se resolve sozinho conforme você
-publicar. Se preferir ocultar a seção por enquanto, basta `showGithubActivity: false` em
-`src/data/profile.ts`.
+Endereço do site: **`https://henrysdevx.github.io/HenryDev-Portfolio/`**
 
 ### Dados ainda não fornecidos
 
 | Item | Onde configurar | Comportamento atual |
 | --- | --- | --- |
-| E-mail público | `src/data/profile.ts` → `email: ''` | Canal e formulário desabilitados, com explicação visível |
+| ~~E-mail público~~ | `src/data/profile.ts` → `email` | **Configurado:** `henryonesxz@gmail.com` — canal e formulário ativos |
 | Currículo em PDF | `public/files/curriculo.pdf` | Botão exibe "Currículo em preparação" |
 | Ano de início na DPL | `src/data/experience.ts` → `period` | Exibe apenas "Atual" |
 | Período dos cursos | `src/data/experience.ts` → `period` | Chip de período oculto |
-| Links de repositório/demo dos projetos | `src/data/projects.ts` → `repoUrl`, `demoUrl` | Botão desabilitado com explicação |
+| Links de repositório/demo dos projetos | `src/data/projects.ts` → `repoUrl`, `demoUrl` | Preenchidos para os 3 projetos novos; os 2 internos seguem sem link |
 | Imagens dos projetos | `public/images/projects/` + campo `image` | Cover gerado com rótulo (STOCK, ECO, DPL) |
 
 Nenhum desses itens foi inventado.
@@ -197,7 +174,7 @@ Nenhum desses itens foi inventado.
 
 ## 6. Passos para publicar
 
-O PR [#1](https://github.com/analistatatico/HenryDev-Portfolio/pull/1) foi mergeado em
+O PR [#1](https://github.com/HenrysDevx/HenryDev-Portfolio/pull/1) foi mergeado em
 `main`. O deploy disparou automaticamente e **falhou no passo `Configure Pages`**:
 
 ```
@@ -214,8 +191,8 @@ O `vite.config.ts` agora deduz a base a partir de `GITHUB_REPOSITORY` no momento
 
 | Repositório | Endereço | `base` |
 | --- | --- | --- |
-| `analistatatico/analistatatico.github.io` | `https://analistatatico.github.io/` | `/` |
-| `analistatatico/HenryDev-Portfolio` | `https://analistatatico.github.io/HenryDev-Portfolio/` | `/HenryDev-Portfolio/` |
+| `HenrysDevx/HenrysDevx.github.io` | `https://henrysdevx.github.io/` | `/` |
+| `HenrysDevx/HenryDev-Portfolio` | `https://henrysdevx.github.io/HenryDev-Portfolio/` | `/HenryDev-Portfolio/` |
 
 Os dois formatos foram testados em navegador real. Nenhuma edição manual é necessária.
 
@@ -225,17 +202,17 @@ Os dois formatos foram testados em navegador real. Nenhuma edição manual é ne
 
 **2.** **Actions → Deploy to GitHub Pages → Run workflow** (ou faça qualquer push em `main`).
 
-**3.** Site no ar em `https://analistatatico.github.io/HenryDev-Portfolio/`.
+**3.** Site no ar em `https://henrysdevx.github.io/HenryDev-Portfolio/`.
 
 ### Opção B — site de usuário na raiz
 
-**1.** Crie o repositório público `analistatatico/analistatatico.github.io`.
+**1.** Crie o repositório público `HenrysDevx/HenrysDevx.github.io`.
 
 **2.** Envie o conteúdo deste repositório para a `main` dele.
 
 **3.** Ative o Pages com **Source: GitHub Actions**.
 
-**4.** Site no ar em `https://analistatatico.github.io/`.
+**4.** Site no ar em `https://henrysdevx.github.io/`.
 
 > Escolhendo a opção A, ajuste `links.website` em `src/data/profile.ts` e as URLs
 > absolutas de `index.html`, `public/sitemap.xml` e `public/robots.txt` para incluir
@@ -243,7 +220,7 @@ Os dois formatos foram testados em navegador real. Nenhuma edição manual é ne
 
 ### README de perfil
 
-Crie o repositório público `analistatatico/analistatatico` e copie
+Crie o repositório público `HenrysDevx/HenrysDevx` e copie
 `github-profile/README.md` para o `README.md` dele. Detalhes em
 `github-profile/INSTRUCOES.md`.
 

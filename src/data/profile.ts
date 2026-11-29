@@ -3,11 +3,11 @@
  * Todo dado pessoal editável vive aqui — nenhum valor é inventado em componentes.
  *
  * PENDÊNCIAS CONFIGURÁVEIS:
- *  - `email`: deixe string vazia enquanto não houver um endereço público definido.
- *             Com valor vazio, os botões de e-mail e o formulário ficam desabilitados.
+ *  - `email`: endereço público de contato. Com string vazia, os botões de e-mail
+ *             e o formulário de contato ficam desabilitados.
  *  - `resumePath`: o botão "Download CV" só é habilitado quando o arquivo existir
  *             de fato em `public/files/curriculo.pdf` (verificado em tempo de execução).
- *  - `githubUsername`: o username é `analistatatico`; "HenryDev" é apenas o nome
+ *  - `githubUsername`: o username é `HenrysDevx`; "HenryDev" é apenas o nome
  *             de exibição do perfil. O usuário `HenryDev` no GitHub pertence a
  *             outra conta e não deve ser usado aqui.
  */
@@ -15,7 +15,7 @@ export const profile = {
   name: 'Abraão Henrique',
   shortName: 'Abraão',
   initials: 'AH',
-  githubUsername: 'analistatatico',
+  githubUsername: 'HenrysDevx',
 
   /**
    * Liga/desliga a seção de atividade pública do GitHub na Home.
@@ -32,12 +32,13 @@ export const profile = {
   countryEn: 'Brazil',
 
   /** E-mail público de contato. Vazio = canal desabilitado na interface. */
-  email: '',
+  email: 'henryonesxz@gmail.com',
 
   links: {
-    github: 'https://github.com/analistatatico',
+    github: 'https://github.com/HenrysDevx',
     linkedin: 'https://linkedin.com/in/abraao-henrique-17442930a',
-    website: 'https://analistatatico.github.io/',
+    // Site de projeto: publicado a partir do repositório HenryDev-Portfolio.
+  website: 'https://henrysdevx.github.io/HenryDev-Portfolio/',
   },
 
   /** Caminho público da fotografia profissional. */

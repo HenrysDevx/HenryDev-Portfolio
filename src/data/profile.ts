@@ -41,7 +41,10 @@ export const profile = {
   website: 'https://henrysdevx.github.io/HenryDev-Portfolio/',
   },
 
-  /** Caminho público da fotografia profissional. */
+  /**
+   * Caminhos públicos. Sempre consumir via `asset()` (src/lib/asset.ts): ele
+   * prefixa a base do Vite, necessária quando o site é servido em subpasta.
+   */
   photo: '/images/profile.jpg',
   photoFull: '/images/profile-full.jpg',
 

@@ -7,7 +7,12 @@ export interface Project {
   /** Identificador estável, usado como chave de lista. */
   id: string;
   name: string;
-  /** Imagem opcional em `public/images/projects/`. Sem imagem, o card usa um cover gerado. */
+  /**
+   * Imagem opcional em `public/images/projects/`, escrita como caminho absoluto.
+   * O componente resolve com `asset()`, que prefixa a base do Vite — sem isso o
+   * arquivo é procurado na raiz do domínio e dá 404 quando o site é servido
+   * em subpasta.
+   */
   image?: string;
   /** Rótulo curto exibido sobre o cover gerado. */
   cover: string;

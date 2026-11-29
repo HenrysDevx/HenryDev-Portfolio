@@ -1,5 +1,6 @@
 import { ExternalLink, Github, Lock } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
+import { asset } from '../lib/asset';
 import type { Project } from '../data/projects';
 
 interface ProjectCardProps {
@@ -28,7 +29,7 @@ export function ProjectCard({ project, compact = false }: ProjectCardProps) {
       <div className="relative h-40 overflow-hidden border-b border-edge bg-surface-soft sm:h-44">
         {project.image ? (
           <img
-            src={project.image}
+            src={asset(project.image)}
             alt=""
             loading="lazy"
             decoding="async"

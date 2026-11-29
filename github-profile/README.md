@@ -82,6 +82,7 @@
 
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
+| **[Piauí: Crônicas do Tempo](https://github.com/HenrysDevx/Projeto-GameDev)** | Jogo educativo de plataforma sobre a história e a geografia do Piauí | `GDevelop` `JavaScript` `Python` |
 | **[Conserva Predial](https://github.com/HenrysDevx/Conserva-Predial)** | Sistema de chamados de manutenção predial com fluxo auditado e relatórios | `React` `Node.js` `PostgreSQL` |
 | **[Vale das Tumbas 2D](https://github.com/HenrysDevx/Vale-das-Tumbas)** · [jogar](https://vale-das-tumbas-2d.vercel.app/) | Jogo em pixel art para aprender lógica de programação | `JavaScript` `Canvas` |
 | **[EcoAventura](https://github.com/HenrysDevx/EcoAventura)** | Plataforma de educação ambiental com gamificação e IA | `FlutterFlow` `Supabase` `Gemini` |

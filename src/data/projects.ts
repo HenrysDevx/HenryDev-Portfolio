@@ -202,7 +202,7 @@ export const projects: Project[] = [
     status: 'production',
     featured: true,
     repoUrl: 'https://github.com/HenrysDevx/Vale-das-Tumbas',
-    demoUrl: null,
+    demoUrl: 'https://vale-das-tumbas-2d.vercel.app/',
   },
   {
     id: 'sistemas-corporativos-dpl',

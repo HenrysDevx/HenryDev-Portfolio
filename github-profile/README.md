@@ -1,152 +1,104 @@
+<img src="https://img.shields.io/badge/Olá,_sou_Abraão_Henrique-141C18?style=for-the-badge&labelColor=00E6A0&color=141C18" alt="Olá, sou Abraão Henrique" />
+
+## `Seja bem-vindo ao meu perfil principal` 👋
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/analistatatico/analistatatico.github.io/main/public/images/profile.jpg" width="150" style="border-radius:50%" alt="Abraão Henrique" />
-
-# Abraão Henrique
-
-**Full Stack Developer · Software Engineering**
-
-*Transformando ideias em soluções digitais.*
-*Turning ideas into digital solutions.*
-
-[![Portfólio](https://img.shields.io/badge/Portfólio-analistatatico.github.io-00E6A0?style=for-the-badge&logo=googlechrome&logoColor=black)](https://analistatatico.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abraao-henrique-17442930a)
+<img src="https://streak-stats.demolab.com?user=HenrysDevx&locale=pt_BR&date_format=j%20M%5B%20Y%5D&theme=transparent&hide_border=true&border_radius=8&ring=00E6A0&fire=00E6A0&currStreakLabel=00E6A0&sideNums=F2F5F3&currStreakNum=F2F5F3&dates=9AA7A0&sideLabels=9AA7A0&background=00000000" alt="Sequência de contribuições de HenrysDevx" />
 
 </div>
 
 ---
 
-## Sobre mim
+## Social
 
-Desenvolvedor de software e estudante de **Ciência da Computação na UNIFAPI** (2024–2028).
-Atuo com **desenvolvimento de sistemas na DPL Construções**, onde transformo necessidades
-operacionais em aplicações que organizam informações, aplicam regras de negócio e apoiam
-a tomada de decisão.
-
-Gosto de entender o problema antes de escrever a primeira linha de código, e de escrever
-código que outra pessoa consiga ler sem precisar de explicação.
-
-<details>
-<summary><b>🇺🇸 English</b></summary>
-
-<br>
-
-Software developer and **Computer Science student at UNIFAPI** (2024–2028).
-I work on **systems development at DPL Construções**, turning operational needs into
-applications that organize information, enforce business rules and support decision-making.
-
-I like to understand the problem before writing the first line of code, and to write code
-that someone else can read without needing an explanation.
-
-</details>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abraao-henrique-17442930a)
+[![Portfólio](https://img.shields.io/badge/PORTFÓLIO-00E6A0?style=for-the-badge&logo=googlechrome&logoColor=black)](https://henrysdevx.github.io/HenryDev-Portfolio/)
+[![E-mail](https://img.shields.io/badge/E--MAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:henryonesxz@gmail.com)
 
 ---
 
-## 🛠️ Tecnologias
+## Skills
 
 **Linguagens**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/DART-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/TAILWIND-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![REST](https://img.shields.io/badge/APIs_REST-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Node.js](https://img.shields.io/badge/NODE.JS-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/EXPRESS.JS-000000?style=for-the-badge&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/PRISMA-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-**Banco de dados**
+**Banco de Dados**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/SUPABASE-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
+![Firebase](https://img.shields.io/badge/FIREBASE-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 **Mobile**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![FlutterFlow](https://img.shields.io/badge/FlutterFlow-4B39EF?style=flat-square&logo=flutter&logoColor=white)
+![Flutter](https://img.shields.io/badge/FLUTTER-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![FlutterFlow](https://img.shields.io/badge/FLUTTERFLOW-4B39EF?style=for-the-badge&logo=flutter&logoColor=white)
 
 **Ferramentas**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-**Inteligência Artificial**
-
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Gemini](https://img.shields.io/badge/GEMINI_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ---
 
-## 🚀 Projetos
-
-### Controle de Materiais
-Sistema corporativo de gerenciamento de estoque e movimentações — requisições,
-aprovações, reservas, separação, entregas, confirmação de recebimento e devoluções,
-com rastreabilidade completa das movimentações.
-
-`React` · `TypeScript` · `Supabase` · `PostgreSQL` · `Prisma`
-
-### EcoAventura
-Plataforma de educação ambiental com autenticação, perfis, questionários,
-gamificação, histórico, conquistas, organização regional e integração com IA.
-
-`FlutterFlow` · `Supabase` · `Firebase` · `Gemini API`
-
-### Sistemas Corporativos — DPL Construções
-Soluções internas para organização de informações operacionais: levantamento de
-requisitos, modelagem de dados, regras de negócio e interfaces de uso diário.
-
-`React` · `TypeScript` · `SQL` · `PostgreSQL`
-
-> Mais detalhes de cada projeto em **[analistatatico.github.io/#/projects](https://analistatatico.github.io/#/projects)**
-
----
-
-## 🎓 Formação
-
-**Bacharelado em Ciência da Computação** — UNIFAPI · 2024–2028
-
-**Cursos complementares**
-
-- Gestão e Mapeamento de Processos de TI — Instituto Aprender
-- Segurança de Redes — SENAC-PI / Cisco Networking Academy
-- Segurança de Endpoint — SENAC-PI / Cisco Networking Academy
-- Banco de Dados — IFRS
-- Automação de Sistemas — IFRS
-
----
-
-## 📊 Estatísticas
+> 🧠 Esta é minha conta principal, dedicada a projetos pessoais e acadêmicos. Curso
+> **Ciência da Computação na UNIFAPI** (2024–2028) e atuo com **desenvolvimento de
+> sistemas na DPL Construções**, transformando necessidades operacionais em aplicações
+> que organizam informações e apoiam a tomada de decisão.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=analistatatico&show_icons=true&hide_border=true&bg_color=141C18&title_color=00E6A0&icon_color=00E6A0&text_color=9AA7A0" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=analistatatico&layout=compact&hide_border=true&bg_color=141C18&title_color=00E6A0&text_color=9AA7A0" alt="Linguagens mais usadas" />
+### 🔗 [→ Acesse meu portfólio completo](https://henrysdevx.github.io/HenryDev-Portfolio/)
 
 </div>
 
 ---
 
-## 📫 Contato
+## Projetos
+
+| Projeto | Descrição | Stack |
+| --- | --- | --- |
+| **[Conserva Predial](https://github.com/HenrysDevx/Conserva-Predial)** | Sistema de chamados de manutenção predial com fluxo auditado e relatórios | `React` `Node.js` `PostgreSQL` |
+| **[Vale das Tumbas 2D](https://github.com/HenrysDevx/Vale-das-Tumbas-2D)** | Jogo em pixel art para aprender lógica de programação | `JavaScript` `Canvas` |
+| **[EcoAventura](https://github.com/HenrysDevx/EcoAventura)** | Plataforma de educação ambiental com gamificação e IA | `FlutterFlow` `Supabase` `Gemini` |
+| **[Portfólio](https://github.com/HenrysDevx/HenryDev-Portfolio)** | Este portfólio, bilíngue e publicado no GitHub Pages | `React` `TypeScript` `Vite` |
+
+---
+
+## Estatísticas
 
 <div align="center">
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-00E6A0?style=for-the-badge&logo=googlechrome&logoColor=black)](https://analistatatico.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abraao-henrique-17442930a)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/analistatatico)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=HenrysDevx&show_icons=true&hide_border=true&bg_color=141C18&title_color=00E6A0&icon_color=00E6A0&text_color=9AA7A0" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenrysDevx&layout=compact&hide_border=true&bg_color=141C18&title_color=00E6A0&text_color=9AA7A0" alt="Linguagens mais usadas" />
+
+</div>
+
+<div align="center">
 
 **Open to opportunities and collaborations.**
 

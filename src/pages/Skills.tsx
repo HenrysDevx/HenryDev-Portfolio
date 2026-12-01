@@ -32,7 +32,7 @@ export function Skills() {
 
   return (
     <div>
-      <Seo title={t.seo.skills.title} description={t.seo.skills.description} path="#/skills" />
+      <Seo title={t.seo.skills.title} description={t.seo.skills.description} path="/skills" />
 
       <PageHero eyebrow={t.skills.eyebrow} title={t.skills.title} lead={t.skills.lead}>
         <p className="mt-6 inline-flex max-w-xl items-start gap-2 rounded-xl border border-edge bg-surface-soft px-4 py-3 text-xs leading-relaxed text-ink-muted">

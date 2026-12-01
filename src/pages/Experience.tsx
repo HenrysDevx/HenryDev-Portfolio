@@ -14,7 +14,7 @@ export function Experience() {
       <Seo
         title={t.seo.experience.title}
         description={t.seo.experience.description}
-        path="#/experience"
+        path="/experience"
       />
 
       <PageHero

@@ -4,7 +4,7 @@ import { useLanguage } from '../hooks/useLanguage';
 import { profile } from '../data/profile';
 
 const ROUTES = [
-  { to: '/home', key: 'home' },
+  { to: '/', key: 'home' },
   { to: '/about', key: 'about' },
   { to: '/projects', key: 'projects' },
   { to: '/experience', key: 'experience' },
@@ -23,7 +23,7 @@ export function Footer() {
       <div className="shell grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr]">
         {/* Identidade */}
         <div>
-          <Link to="/home" className="flex items-center gap-2.5">
+          <Link to="/" className="flex items-center gap-2.5">
             <span className="grid h-9 w-9 place-items-center rounded-lg border border-brand/30 bg-brand/10 font-display text-sm font-bold text-brand">
               {profile.initials}
             </span>

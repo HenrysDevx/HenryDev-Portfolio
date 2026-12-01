@@ -6,7 +6,7 @@ import { LanguageSwitcher } from './LanguageSwitcher';
 import { profile } from '../data/profile';
 
 const ROUTES = [
-  { to: '/home', key: 'home' },
+  { to: '/', key: 'home' },
   { to: '/about', key: 'about' },
   { to: '/projects', key: 'projects' },
   { to: '/experience', key: 'experience' },
@@ -77,7 +77,7 @@ export function Navbar() {
         >
           {/* Logo */}
           <Link
-            to="/home"
+            to="/"
             className="group flex items-center gap-2.5"
             aria-label={`${profile.name} — ${t.nav.home}`}
           >

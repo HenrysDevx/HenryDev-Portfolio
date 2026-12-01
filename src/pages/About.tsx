@@ -25,7 +25,7 @@ export function About() {
 
   return (
     <div>
-      <Seo title={t.seo.about.title} description={t.seo.about.description} path="#/about" />
+      <Seo title={t.seo.about.title} description={t.seo.about.description} path="/about" />
 
       <PageHero eyebrow={t.about.eyebrow} title={t.about.title} lead={t.about.lead} />
 

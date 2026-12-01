@@ -31,16 +31,19 @@ metadados de SEO específicos e conteúdo traduzido integralmente.
 
 | Rota | Conteúdo |
 | --- | --- |
-| `#/home` | Hero com fotografia, animação de digitação, terminal, resumo, stack, projetos em destaque, experiência e chamada para contato |
-| `#/about` | Trajetória, formação, interesses, objetivos, linha do tempo e princípios de engenharia |
-| `#/projects` | Catálogo de projetos com filtros por categoria |
-| `#/experience` | Atuação profissional, formação acadêmica e cursos complementares |
-| `#/skills` | Stack técnico organizado por área |
-| `#/contact` | Canais diretos e formulário funcional via `mailto:` |
+| `/` | Hero com fotografia, animação de digitação, terminal, resumo, stack, projetos em destaque, experiência e chamada para contato |
+| `/about` | Trajetória, formação, interesses, objetivos, linha do tempo e princípios de engenharia |
+| `/projects` | Catálogo de projetos com filtros por categoria |
+| `/experience` | Atuação profissional, formação acadêmica e cursos complementares |
+| `/skills` | Stack técnico organizado por área |
+| `/contact` | Canais diretos e formulário funcional via `mailto:` |
 
-> A navegação usa **HashRouter**. Isso garante que `https://henrysdevx.github.io/#/projects`
-> funcione ao ser aberto diretamente, sem o 404 que o GitHub Pages retornaria em um
-> roteador baseado em caminho.
+> A navegação usa **BrowserRouter**, com endereços limpos (`/projects`, sem `#`).
+> Para que abrir uma rota diretamente funcione no GitHub Pages, o build publica um
+> `404.html` idêntico ao `index.html`: o Pages o serve para qualquer caminho que não
+> exista como arquivo, a aplicação carrega e o React Router resolve a rota pelo
+> próprio caminho. Links antigos com `#/` continuam funcionando — são convertidos
+> para o caminho equivalente antes da aplicação montar.
 
 ---
 

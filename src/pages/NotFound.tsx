@@ -41,7 +41,7 @@ export function NotFound() {
             </pre>
           </Terminal>
 
-          <Link to="/home" className="btn-primary mt-8">
+          <Link to="/" className="btn-primary mt-8">
             <HomeIcon size={16} aria-hidden="true" />
             {t.notFound.button}
           </Link>

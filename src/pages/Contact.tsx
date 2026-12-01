@@ -112,7 +112,7 @@ export function Contact() {
 
   return (
     <div>
-      <Seo title={t.seo.contact.title} description={t.seo.contact.description} path="#/contact" />
+      <Seo title={t.seo.contact.title} description={t.seo.contact.description} path="/contact" />
 
       <PageHero eyebrow={t.contact.eyebrow} title={t.contact.title} lead={t.contact.lead}>
         <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-brand/30 bg-brand/10 px-4 py-2 font-mono text-xs text-brand">

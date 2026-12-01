@@ -5,7 +5,7 @@ import { profile } from '../data/profile';
 interface SeoProps {
   title: string;
   description: string;
-  /** Caminho com hash da rota atual, ex.: `#/projects`. */
+  /** Caminho da rota atual, ex.: `/projects`. Use `/` para a página inicial. */
   path?: string;
 }
 
@@ -13,9 +13,10 @@ interface SeoProps {
  * Metadados por página. Título, descrição, idioma e URL canônica
  * acompanham a rota e o idioma selecionado.
  */
-export function Seo({ title, description, path = '' }: SeoProps) {
+export function Seo({ title, description, path = '/' }: SeoProps) {
   const { t } = useLanguage();
-  const url = `${profile.links.website}${path}`;
+  // `website` termina com barra; `path` começa com barra. Evita `//`.
+  const url = `${profile.links.website.replace(/\/+$/, '')}${path}`;
   const image = `${profile.links.website}images/og-image.png`;
 
   return (

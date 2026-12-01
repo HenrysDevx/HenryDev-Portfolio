@@ -30,7 +30,7 @@ export function Projects() {
 
   return (
     <div>
-      <Seo title={t.seo.projects.title} description={t.seo.projects.description} path="#/projects" />
+      <Seo title={t.seo.projects.title} description={t.seo.projects.description} path="/projects" />
 
       <PageHero eyebrow={t.projects.eyebrow} title={t.projects.title} lead={t.projects.lead}>
         {/* Filtros */}

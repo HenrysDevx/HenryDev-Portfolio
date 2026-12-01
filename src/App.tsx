@@ -13,7 +13,7 @@ import { Contact } from './pages/Contact';
 import { NotFound } from './pages/NotFound';
 
 const PAGES = [
-  { path: '/home', element: <Home /> },
+  { path: '/', element: <Home /> },
   { path: '/about', element: <About /> },
   { path: '/projects', element: <Projects /> },
   { path: '/experience', element: <Experience /> },
@@ -32,7 +32,8 @@ export default function App() {
       <main id="main" className="flex-1">
         <AnimatePresence mode="wait" initial={false}>
           <Routes location={location} key={location.pathname}>
-            <Route path="/" element={<Navigate to="/home" replace />} />
+            {/* Endereço antigo mantido para não quebrar links já divulgados. */}
+            <Route path="/home" element={<Navigate to="/" replace />} />
 
             {PAGES.map((page) => (
               <Route

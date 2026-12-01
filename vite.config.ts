@@ -1,8 +1,6 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-
-// `process` sem depender de @types/node — só o que é usado aqui.
-declare const process: { env: Record<string, string | undefined> };
+import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 
 /**
  * Descobre o caminho base a partir do repositório em que o build roda.
@@ -24,9 +22,41 @@ function resolveBase(): string {
   return name.toLowerCase() === `${owner.toLowerCase()}.github.io` ? '/' : `/${name}/`;
 }
 
+/** Rotas da aplicação que ganham um arquivo próprio no build. */
+const ROTAS = ['about', 'projects', 'experience', 'skills', 'contact'];
+
+/**
+ * O GitHub Pages não tem reescrita de URL: ele serve arquivos.
+ *
+ * Para cada rota publicamos `<rota>/index.html` com o conteúdo do `index.html`.
+ * Assim abrir `/HenryDev-Portfolio/about` direto responde **200**, e não o 404
+ * que uma SPA costuma devolver nesse caso — o que importa para buscadores e
+ * para quem compartilha o link.
+ *
+ * O `404.html` continua existindo como rede de segurança: qualquer caminho fora
+ * dessa lista carrega a aplicação, que mostra a própria página de 404.
+ */
+function spaRoutes() {
+  return {
+    name: 'spa-rotas-estaticas',
+    closeBundle() {
+      const dir = 'dist';
+      const index = `${dir}/index.html`;
+      if (!existsSync(index)) return;
+
+      copyFileSync(index, `${dir}/404.html`);
+
+      for (const rota of ROTAS) {
+        mkdirSync(`${dir}/${rota}`, { recursive: true });
+        copyFileSync(index, `${dir}/${rota}/index.html`);
+      }
+    },
+  };
+}
+
 export default defineConfig({
   base: resolveBase(),
-  plugins: [react()],
+  plugins: [react(), spaRoutes()],
   build: {
     outDir: 'dist',
     sourcemap: false,

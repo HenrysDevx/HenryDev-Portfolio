@@ -1,11 +1,22 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { HashRouter } from 'react-router-dom';
+import { BrowserRouter } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import App from './App';
 import { LanguageProvider } from './hooks/useLanguage';
 import './styles/global.css';
 import './styles/animations.css';
+
+/**
+ * Links antigos usavam hash (`/#/projects`). Quem tiver um salvo continua
+ * chegando ao lugar certo: o hash é convertido em caminho antes do React montar.
+ */
+const legacyHash = window.location.hash;
+if (/^#\/[a-z-]*/i.test(legacyHash)) {
+  const base = import.meta.env.BASE_URL.replace(/\/+$/, '');
+  const target = legacyHash.slice(1).replace(/^\/home$/, '/');
+  window.history.replaceState(null, '', `${base}${target}${window.location.search}`);
+}
 
 const container = document.getElementById('root');
 
@@ -17,10 +28,11 @@ createRoot(container).render(
   <StrictMode>
     <HelmetProvider>
       <LanguageProvider>
-        {/* HashRouter evita 404 em navegação direta no GitHub Pages. */}
-        <HashRouter>
+        {/* Caminhos limpos, sem hash. O 404.html gerado no build devolve esta
+            mesma aplicação para qualquer rota aberta diretamente. */}
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <App />
-        </HashRouter>
+        </BrowserRouter>
       </LanguageProvider>
     </HelmetProvider>
   </StrictMode>,

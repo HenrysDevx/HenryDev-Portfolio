@@ -39,7 +39,7 @@ export function Home() {
 
   return (
     <div>
-      <Seo title={t.seo.home.title} description={t.seo.home.description} path="#/home" />
+      <Seo title={t.seo.home.title} description={t.seo.home.description} path="/" />
 
       {/* ============================ HERO ============================ */}
       <section className="relative overflow-hidden pb-16 pt-28 sm:pb-20 sm:pt-32 lg:pt-36">

@@ -228,6 +228,7 @@ export const en: Translation = {
     featured: 'Featured',
     viewCode: 'Code',
     viewDemo: 'Live demo',
+    download: 'Download',
     linkPending: 'Link not available',
     linkPendingHint: 'Repository not published yet. The link is configurable in src/data/projects.ts.',
     featuresTitle: 'Features',

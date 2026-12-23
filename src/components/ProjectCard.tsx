@@ -1,4 +1,4 @@
-import { ExternalLink, Github, Lock } from 'lucide-react';
+import { Download, ExternalLink, Github, Lock } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
 import { asset } from '../lib/asset';
 import type { Project } from '../data/projects';
@@ -149,6 +149,18 @@ export function ProjectCard({ project, compact = false }: ProjectCardProps) {
             >
               <ExternalLink size={14} aria-hidden="true" />
               {t.projects.viewDemo}
+            </a>
+          ) : null}
+
+          {project.downloadUrl ? (
+            <a
+              href={project.downloadUrl}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="btn-primary px-4 py-2 text-xs"
+            >
+              <Download size={14} aria-hidden="true" />
+              {t.projects.download}
             </a>
           ) : null}
         </div>

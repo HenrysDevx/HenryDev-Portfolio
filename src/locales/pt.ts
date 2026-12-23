@@ -226,6 +226,7 @@ export const pt = {
     featured: 'Destaque',
     viewCode: 'Código',
     viewDemo: 'Demonstração',
+    download: 'Baixar',
     linkPending: 'Link não disponível',
     linkPendingHint: 'Repositório ainda não publicado. O link é configurável em src/data/projects.ts.',
     featuresTitle: 'Funcionalidades',

@@ -292,7 +292,7 @@ export const projects: Project[] = [
     status: 'development',
     featured: true,
     repoUrl: 'https://github.com/HenrysDevx/Projeto-GameDev',
-    demoUrl: null,
+    demoUrl: 'https://henrysdevx.github.io/Projeto-GameDev/',
     downloadUrl: 'https://github.com/HenrysDevx/Projeto-GameDev/releases',
   },
   {

@@ -26,6 +26,12 @@ export interface Project {
   /** Links reais apenas. `null` mantém o botão visível porém desabilitado. */
   repoUrl: string | null;
   demoUrl: string | null;
+  /**
+   * Página de downloads do projeto, quando existe build publicado.
+   * Aponta para a lista de releases, não para um arquivo: assim o link
+   * continua certo quando uma versão nova é publicada.
+   */
+  downloadUrl?: string | null;
   year?: string;
 }
 
@@ -287,6 +293,7 @@ export const projects: Project[] = [
     featured: true,
     repoUrl: 'https://github.com/HenrysDevx/Projeto-GameDev',
     demoUrl: null,
+    downloadUrl: 'https://github.com/HenrysDevx/Projeto-GameDev/releases',
   },
   {
     id: 'sistemas-corporativos-dpl',
